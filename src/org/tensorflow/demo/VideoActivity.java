@@ -1,8 +1,8 @@
 package org.tensorflow.demo;
 import android.annotation.SuppressLint;
 import android.content.Intent;
-import android.support.v7.app.AppCompatActivity;
-import android.support.annotation.NonNull;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.annotation.NonNull;
 import android.Manifest;
 import android.os.Bundle;
 import android.util.Log;
